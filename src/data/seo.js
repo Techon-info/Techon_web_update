@@ -69,9 +69,9 @@ export const pages = {
   '/contact': {
     title: 'Contact Us | Techon IT Solution',
     description:
-      'Contact Techon IT Solution for a website, app, design or software project. Call 88077 12204, WhatsApp us or send a message for a quick reply.',
+      'Contact Techon IT Solution for a website, app, design or software project. Call 63850 48688, WhatsApp us or send a message for a quick reply.',
     heading: 'Contact Techon IT Solution',
-    summary: 'Call 88077 12204, WhatsApp or email techonitsolution@gmail.com. Working hours 9 AM to 8 PM.',
+    summary: 'Call 63850 48688, WhatsApp or email techonitsolution@gmail.com. Working hours 9 AM to 8 PM.',
     priority: '0.7',
   },
 };
@@ -125,7 +125,7 @@ export const organizationJsonLd = {
       url: SITE_URL,
       logo: DEFAULT_IMAGE,
       email: 'techonitsolution@gmail.com',
-      telephone: '+91-88077-12204',
+      telephone: '+91-63850-48688',
       sameAs: [
         'https://www.instagram.com/mr_techon',
         'https://www.linkedin.com/company/techonitsolution',

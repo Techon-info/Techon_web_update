@@ -248,7 +248,7 @@ const Contact = () => {
                 </svg>
               </div>
               <h3>Phone Number</h3>
-              <p>88077 12204</p>
+              <p>63850 48688</p>
             </div>
 
             <div className={styles.info_card}>

@@ -135,7 +135,7 @@ const Navbar = () => {
                 <i className="bx bxl-linkedin-square"></i>
               </a>
               <a 
-                href="https://wa.me/918807712204" 
+                href="https://wa.me/916385048688" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"
@@ -156,7 +156,7 @@ const Navbar = () => {
         {/* WhatsApp Floating Button (Desktop) */}
         <div className={styles.contact_us}>
           <a
-            href="https://wa.me/918807712204"
+            href="https://wa.me/916385048688"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Contact us on WhatsApp"
